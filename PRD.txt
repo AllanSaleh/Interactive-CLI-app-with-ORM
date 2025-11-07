@@ -1,0 +1,39 @@
+What should we be able to do with a social media app?
+
+- Register an account
+- Login into account
+- follow other accounts
+- unfollow accounts
+- create a post
+- update a post
+- get posts
+- delete a post
+- like posts
+- unlike posts
+- search users
+
+
+PRD
+
+- Track the current users
+
+USERS:
+- CRUD for users
+
+AUTHENTICATION:
+- register user (Create user)
+- login user (set my current user)
+
+POSTS:
+- CRUD for posts
+
+SOCIAL MEDIA FUNCTIONS:
+- Liking posts
+- Unliking posts
+- Follow others users
+- unfollow others
+- view followers
+- view following
+
+
+-view my feed (All the posts of the people that I follow)
